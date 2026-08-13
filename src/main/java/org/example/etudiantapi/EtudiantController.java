@@ -1,5 +1,6 @@
 package org.example.etudiantapi;
 
+import org.example.etudiantapi.Model.Etudiant;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
