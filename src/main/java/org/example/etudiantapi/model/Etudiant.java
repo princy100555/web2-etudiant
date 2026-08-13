@@ -1,4 +1,4 @@
-package org.example.etudiantapi.Model;
+package org.example.etudiantapi.model;
 
 public class Etudiant {
     private Long id;
