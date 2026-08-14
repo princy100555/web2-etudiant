@@ -1,0 +1,25 @@
+{
+  "name": "etudiant-api-ts",
+  "version": "1.0.0",
+  "description": "API REST de gestion des etudiants, ecrite en TypeScript avec une architecture Model / Repository / Service / Controller",
+  "type": "module",
+  "main": "dist/serveur.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/serveur.js",
+    "dev": "tsx watch src/serveur.ts",
+    "lint": "tsc --noEmit"
+  },
+  "keywords": ["etudiant", "api", "express", "typescript"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/node": "^22.10.2",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
